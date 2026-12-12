@@ -1,7 +1,7 @@
-from turtle import textinput
+from database import add_expense,show_expenses,searchexpenses,delete_expense1,delete_expense,calulateexpense
 import pandas as pd
 import streamlit as st
-from database import add_expense,show_expenses,searchexpenses,delete_expense1,delete_expense,calulateexpense
+
 st.set_page_config(
     page_title="Expense Tracker",
     page_icon="💰",

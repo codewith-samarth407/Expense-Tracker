@@ -1,5 +1,8 @@
 # Expense Tracker
 
+
+🚀 **[Live Demo](https://expense-tracker-by-samarth.streamlit.app/)**
+
 A simple Expense Tracker built with Python, SQLite, Streamlit, and Pandas.
 
 ## Features
@@ -45,9 +48,7 @@ pip install streamlit pandas
 streamlit run test.py
 ```
 
-## Live Demo
 
-[Click here to view the Expense Tracker](https://expense-tracker-by-samarth.streamlit.app)
 
 ## Author
 
